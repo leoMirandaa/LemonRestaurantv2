@@ -30,6 +30,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		7C07AA802E4581DC005071CF /* Practice */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Practice;
+			sourceTree = "<group>";
+		};
 		7C7C2CE22E42EB1400F7E630 /* LemonRestaurantCH2 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LemonRestaurantCH2;
@@ -75,6 +80,7 @@
 		7C7C2CD72E42EB1400F7E630 = {
 			isa = PBXGroup;
 			children = (
+				7C07AA802E4581DC005071CF /* Practice */,
 				7C7C2CE22E42EB1400F7E630 /* LemonRestaurantCH2 */,
 				7C7C2CF02E42EB1700F7E630 /* LemonRestaurantCH2Tests */,
 				7C7C2CFA2E42EB1700F7E630 /* LemonRestaurantCH2UITests */,
@@ -108,6 +114,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				7C07AA802E4581DC005071CF /* Practice */,
 				7C7C2CE22E42EB1400F7E630 /* LemonRestaurantCH2 */,
 			);
 			name = LemonRestaurantCH2;
